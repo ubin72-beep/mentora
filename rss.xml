@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>멘토라 (Mentora) — AI 성향 분석 × 동서양 기질 아카이브</title>
+    <link>https://mentora.co.kr/</link>
+    <description>16유형 선호지표, 에니어그램, Big Five부터 멘토라 독점 동양 4군자 마음 기질분석과 60p+ 심층 PDF 워크북까지. 흩어진 나를 하나로 읽는 자기이해 성향 아카이브.</description>
+    <language>ko</language>
+    <pubDate>Fri, 04 Dec 2026 00:30:00 +0900</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:30:00 +0900</lastBuildDate>
+    <atom:link href="https://mentora.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>15종 통합 성향·기질 무료 탐색 아카이브</title>
+      <link>https://mentora.co.kr/#assessments</link>
+      <guid isPermaLink="true">https://mentora.co.kr/#assessments</guid>
+      <description>16유형 선호지표, 에니어그램 9유형, Big Five, 사랑의 언어, 마음 회복탄력성, 가치관 나침반 등 15가지 자기이해 성향 탐색을 무료로 체험해 보세요.</description>
+      <pubDate>Fri, 04 Dec 2026 00:30:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>멘토라 독점 — 동양 4군자(四君子) 마음 기질분석</title>
+      <link>https://mentora.co.kr/#four-gentlemen</link>
+      <guid isPermaLink="true">https://mentora.co.kr/#four-gentlemen</guid>
+      <description>매화·난초·국화·대나무 네 가지 동양의 상징을 현대적 성향 언어로 재해석한 멘토라 시그니처 기질 탐색으로 나의 품격과 관계의 온도를 발견해 보세요.</description>
+      <pubDate>Fri, 04 Dec 2026 00:30:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>나만을 위한 60p+ 심층 PDF 워크북 에디션</title>
+      <link>https://mentora.co.kr/#guidebooks</link>
+      <guid isPermaLink="true">https://mentora.co.kr/#guidebooks</guid>
+      <description>유형별 강점과 추천 직무 30선, 연애·부부·팀 소통 매뉴얼, 30일 자기성찰 질문지까지 담은 평생 소장 PDF 워크북을 확인해 보세요.</description>
+      <pubDate>Fri, 04 Dec 2026 00:30:00 +0900</pubDate>
+    </item>
+  </channel>
+</rss>
