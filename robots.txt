@@ -1,0 +1,14 @@
+# Mentora (mentora.co.kr) 검색엔진 크롤러 수집 허용 설정
+User-agent: *
+Allow: /
+
+# 네이버 검색로봇 (Yeti)
+User-agent: Yeti
+Allow: /
+
+# 구글 검색로봇 (Googlebot)
+User-agent: Googlebot
+Allow: /
+
+# 사이트맵 위치 안내
+Sitemap: https://mentora.co.kr/sitemap.xml
