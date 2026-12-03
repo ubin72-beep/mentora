@@ -1147,6 +1147,64 @@
         </div>
     </div>
 
+    <!-- MODAL 7-D: PRE-RESULT 3-SECOND INSIGHT CHECK MODAL -->
+    <div id="pre-result-insight-modal" class="fixed inset-0 z-[58] hidden items-center justify-center bg-charcoal/70 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-borderline max-h-[92vh] overflow-y-auto animate-fade-up">
+            <div class="flex items-start justify-between gap-3 mb-3">
+                <div>
+                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-sage-soft text-sage text-[11px] font-bold">분석 완료 · 3초 체크</span>
+                    <h3 class="font-serif text-lg sm:text-xl font-bold text-charcoal mt-1.5">결과를 열기 전, 딱 3초만 알려주세요</h3>
+                    <p class="text-xs text-muted mt-1 leading-relaxed">더 정확한 맞춤 리포트와 콘텐츠 개선을 위한 익명 통계로만 활용됩니다. (개인정보 수집 없음)</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 mt-5">
+                <!-- Q1: Age -->
+                <div>
+                    <p class="text-xs font-bold text-charcoal mb-2">1. 연령대</p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2" id="insight-age-group">
+                        <button type="button" onclick="pickInsightChip('age', '10·20대', this)" class="insight-chip-age px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">10·20대</button>
+                        <button type="button" onclick="pickInsightChip('age', '30대', this)" class="insight-chip-age px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">30대</button>
+                        <button type="button" onclick="pickInsightChip('age', '40대', this)" class="insight-chip-age px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">40대</button>
+                        <button type="button" onclick="pickInsightChip('age', '50대 이상', this)" class="insight-chip-age px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">50대 이상</button>
+                    </div>
+                </div>
+
+                <!-- Q2: Interest -->
+                <div>
+                    <p class="text-xs font-bold text-charcoal mb-2">2. 요즘 가장 큰 관심사</p>
+                    <div class="flex flex-wrap gap-2" id="insight-interest-group">
+                        <button type="button" onclick="pickInsightChip('interest', '진로·커리어', this)" class="insight-chip-interest px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">진로·커리어</button>
+                        <button type="button" onclick="pickInsightChip('interest', '연애·부부', this)" class="insight-chip-interest px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">연애·부부</button>
+                        <button type="button" onclick="pickInsightChip('interest', '대인관계', this)" class="insight-chip-interest px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">대인관계</button>
+                        <button type="button" onclick="pickInsightChip('interest', '마음 회복', this)" class="insight-chip-interest px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">마음 회복</button>
+                        <button type="button" onclick="pickInsightChip('interest', '인생 2막', this)" class="insight-chip-interest px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">인생 2막</button>
+                    </div>
+                </div>
+
+                <!-- Q3: Channel -->
+                <div>
+                    <p class="text-xs font-bold text-charcoal mb-2">3. 멘토라를 어떻게 알게 되셨나요?</p>
+                    <div class="grid grid-cols-2 gap-2" id="insight-channel-group">
+                        <button type="button" onclick="pickInsightChip('channel', '지인·카톡 추천', this)" class="insight-chip-channel px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">지인·카톡 추천</button>
+                        <button type="button" onclick="pickInsightChip('channel', '인스타·SNS', this)" class="insight-chip-channel px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">인스타·SNS</button>
+                        <button type="button" onclick="pickInsightChip('channel', '네이버·구글 검색', this)" class="insight-chip-channel px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">네이버·구글 검색</button>
+                        <button type="button" onclick="pickInsightChip('channel', '기타', this)" class="insight-chip-channel px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all">기타</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-6 space-y-2">
+                <button type="button" onclick="submitPreResultInsight(false)" class="w-full py-3.5 rounded-xl bg-sage hover:bg-sage-light text-white text-sm font-bold shadow-sm transition-colors">
+                    내 분석 결과 바로 보기 →
+                </button>
+                <button type="button" onclick="submitPreResultInsight(true)" class="w-full py-2 text-xs font-medium text-muted hover:text-charcoal transition-colors">
+                    건너뛰고 바로 결과 보기
+                </button>
+            </div>
+        </div>
+    </div>
+
     <!-- MODAL 8: RESPONSIVE ADMIN DASHBOARD OVERLAY -->
     <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-charcoal/70 backdrop-blur-sm p-2 sm:p-6 overflow-y-auto">
         <div class="bg-oatmeal rounded-3xl max-w-6xl mx-auto my-2 border border-borderline shadow-2xl overflow-hidden animate-fade-up">
@@ -1179,6 +1237,7 @@
                 <!-- Admin Tabs -->
                 <div class="flex items-center gap-2 overflow-x-auto no-scrollbar border-b border-borderline pb-3">
                     <button onclick="switchAdminTab('tests')" id="adtab-tests" class="admin-tab px-4 py-2 rounded-xl text-xs font-bold bg-sage text-white whitespace-nowrap">15종 검사 노출 관리</button>
+                    <button onclick="switchAdminTab('insights')" id="adtab-insights" class="admin-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white text-muted border border-borderline whitespace-nowrap">방문자 인사이트</button>
                     <button onclick="switchAdminTab('members')" id="adtab-members" class="admin-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white text-muted border border-borderline whitespace-nowrap">회원 목록</button>
                     <button onclick="switchAdminTab('orders')" id="adtab-orders" class="admin-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white text-muted border border-borderline whitespace-nowrap">주문 및 환불 관리</button>
                     <button onclick="switchAdminTab('kakao')" id="adtab-kakao" class="admin-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white text-muted border border-borderline whitespace-nowrap">카톡 발송 요청</button>
@@ -1190,6 +1249,76 @@
                     <p class="text-xs text-muted mb-4">토글을 변경하면 메인 홈페이지의 15종 카탈로그에 즉시 반영됩니다.</p>
                     <div id="admin-tests-list" class="grid grid-cols-1 md:grid-cols-2 gap-3">
                         <!-- Rendered by JS -->
+                    </div>
+                </div>
+
+                <!-- Panel: Visitor Insights (Free Users Analytics) -->
+                <div id="admin-panel-insights" class="hidden space-y-5">
+                    <!-- Summary Strip -->
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div class="bg-white rounded-2xl border border-borderline p-4">
+                            <span class="text-[11px] font-semibold text-muted">수집된 무료 참여 로그</span>
+                            <p id="insight-kpi-total" class="font-serif text-2xl font-bold text-sage mt-1">0건</p>
+                        </div>
+                        <div class="bg-white rounded-2xl border border-borderline p-4">
+                            <span class="text-[11px] font-semibold text-muted">모바일 접속 비율</span>
+                            <p id="insight-kpi-mobile" class="font-serif text-2xl font-bold text-charcoal mt-1">0%</p>
+                        </div>
+                        <div class="bg-white rounded-2xl border border-borderline p-4">
+                            <span class="text-[11px] font-semibold text-muted">최다 연령대</span>
+                            <p id="insight-kpi-top-age" class="font-serif text-2xl font-bold text-terracotta mt-1">-</p>
+                        </div>
+                        <div class="bg-white rounded-2xl border border-borderline p-4">
+                            <span class="text-[11px] font-semibold text-muted">최다 관심사</span>
+                            <p id="insight-kpi-top-interest" class="font-serif text-2xl font-bold text-sage mt-1">-</p>
+                        </div>
+                    </div>
+
+                    <!-- 3 Distribution Charts -->
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+                        <div class="bg-white rounded-2xl border border-borderline p-5">
+                            <h4 class="text-xs font-bold text-sage uppercase tracking-wider mb-3">연령대 분포</h4>
+                            <div id="insight-chart-age" class="space-y-2.5"></div>
+                        </div>
+                        <div class="bg-white rounded-2xl border border-borderline p-5">
+                            <h4 class="text-xs font-bold text-terracotta uppercase tracking-wider mb-3">핵심 관심사 분포</h4>
+                            <div id="insight-chart-interest" class="space-y-2.5"></div>
+                        </div>
+                        <div class="bg-white rounded-2xl border border-borderline p-5">
+                            <h4 class="text-xs font-bold text-charcoal uppercase tracking-wider mb-3">인기 검사 TOP 5</h4>
+                            <div id="insight-chart-tests" class="space-y-2.5"></div>
+                        </div>
+                    </div>
+
+                    <!-- Live Free Participant Logs Table -->
+                    <div class="bg-white rounded-2xl border border-borderline p-5">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                            <div>
+                                <h4 class="text-sm font-bold text-charcoal">실시간 무료 참여자 로그</h4>
+                                <p class="text-[11px] text-muted mt-0.5">결과 보기 직전 3초 체크와 자동 감지된 기기·유입 경로가 실시간으로 기록됩니다.</p>
+                            </div>
+                            <button onclick="exportVisitorLogsCsv()" class="shrink-0 px-3.5 py-2 rounded-xl bg-sage hover:bg-sage-light text-white text-xs font-bold transition-colors">
+                                엑셀(CSV) 다운로드
+                            </button>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-xs">
+                                <thead>
+                                    <tr class="border-b border-borderline text-muted">
+                                        <th class="pb-3 pr-3 font-semibold">시간</th>
+                                        <th class="pb-3 pr-3 font-semibold">기기</th>
+                                        <th class="pb-3 pr-3 font-semibold">유입 경로</th>
+                                        <th class="pb-3 pr-3 font-semibold">연령대</th>
+                                        <th class="pb-3 pr-3 font-semibold">관심사</th>
+                                        <th class="pb-3 pr-3 font-semibold">완료한 검사</th>
+                                        <th class="pb-3 font-semibold">결과 유형</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-insights-tbody" class="divide-y divide-borderline/60">
+                                    <!-- Rendered by JS -->
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
                 </div>
 
@@ -1261,6 +1390,34 @@
                     <div>
                         <label class="block text-xs font-bold text-charcoal mb-1">푸터 고객센터 정보 (2행)</label>
                         <input type="text" id="admin-input-biz2" class="w-full px-4 py-2.5 rounded-xl bg-oatmeal border border-borderline text-xs sm:text-sm">
+                    </div>
+                    <div class="pt-4 border-t border-borderline space-y-3">
+                        <div>
+                            <h4 class="text-xs font-bold text-sage">실제 PDF 가이드북 파일 링크 연결</h4>
+                            <p class="text-[11px] text-muted mt-0.5">GitHub 저장소의 <code class="px-1 py-0.5 rounded bg-oatmeal">pdf/</code> 폴더에 올린 파일 경로(예: <code class="px-1 py-0.5 rounded bg-oatmeal">./pdf/single.pdf</code>) 또는 구글 드라이브/클라우드 다운로드 주소를 입력하세요.</p>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-charcoal mb-1">단품 에디션 PDF 주소</label>
+                            <input type="text" id="admin-input-pdf-single" placeholder="./pdf/mentora-single.pdf" class="w-full px-4 py-2.5 rounded-xl bg-oatmeal border border-borderline text-xs sm:text-sm font-mono">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-charcoal mb-1">시그니처 커플·통합 번들 PDF 주소</label>
+                            <input type="text" id="admin-input-pdf-bundle" placeholder="./pdf/mentora-bundle.pdf" class="w-full px-4 py-2.5 rounded-xl bg-oatmeal border border-borderline text-xs sm:text-sm font-mono">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-charcoal mb-1">올인원 마스터 패스 PDF 주소</label>
+                            <input type="text" id="admin-input-pdf-master" placeholder="./pdf/mentora-master.pdf" class="w-full px-4 py-2.5 rounded-xl bg-oatmeal border border-borderline text-xs sm:text-sm font-mono">
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-borderline space-y-2.5">
+                        <div>
+                            <h4 class="text-xs font-bold text-terracotta">구글 스프레드시트 자동 수집 연동 (무료 · GitHub Pages용)</h4>
+                            <p class="text-[11px] text-muted mt-0.5 leading-relaxed">구글 시트 Apps Script 웹 앱 URL을 입력해 두면, 다른 사람 핸드폰에서 무료 검사를 완료할 때마다 내 구글 시트로 자동 전송·누적됩니다.</p>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-charcoal mb-1">Google Apps Script 웹 앱 URL</label>
+                            <input type="url" id="admin-input-sheet-url" placeholder="https://script.google.com/macros/s/.../exec" class="w-full px-4 py-2.5 rounded-xl bg-oatmeal border border-borderline text-xs sm:text-sm font-mono">
+                        </div>
                     </div>
                     <div class="flex justify-end">
                         <button onclick="saveAdminSettings()" class="px-5 py-2.5 rounded-xl bg-sage hover:bg-sage-light text-white text-xs font-bold">설정 즉시 반영하기</button>
@@ -1385,13 +1542,28 @@
                         { label: '매화(통찰)', pct: 90 },
                         { label: '대나무(원칙)', pct: 80 },
                         { label: '국화(여유)', pct: 70 },
-                        { label: '난초(공감)', pct: 65 }
+                        { label: '난초(공감)', pct: 75 }
                     ],
-                    date: '2026-12-02'
+                    date: '2026-12-01'
                 }
             ],
-            purchasedPdfs: [
-                { title: '16유형 심층 워크북 (62p)', date: '2026-12-01' }
+            // 초기 샘플 PDF는 비워두고, 로그인한 회원이 결제 완료 시 계정에 귀속됩니다.
+            purchasedPdfs: [],
+            // 실제 PDF 파일 경로 (GitHub 저장소에 pdf 폴더를 만들어 올리거나 외부 클라우드 링크로 교체)
+            pdfLinks: {
+                single: './pdf/mentora-single.pdf',
+                bundle: './pdf/mentora-bundle.pdf',
+                master: './pdf/mentora-master.pdf'
+            },
+            // 방문자 익명 인사이트 프로필 & 구글 시트 웹훅
+            visitorProfile: null,
+            sheetWebhookUrl: '',
+            visitorLogs: [
+                { time: '2026-12-03 21:14', device: '모바일', channel: '인스타·SNS', age: '30대', interest: '진로·커리어', testTitle: '16유형 성격·선호지표 탐색', archetype: '전략적 직관 통찰형 (N-중심 결)' },
+                { time: '2026-12-03 19:42', device: '모바일', channel: '지인·카톡 추천', age: '40대', interest: '연애·부부', testTitle: '사랑의 언어 & 관계 소통 탐색', archetype: '함께하는 시간 · 몰입 교감형' },
+                { time: '2026-12-03 16:08', device: 'PC', channel: '네이버·구글 검색', age: '50대 이상', interest: '인생 2막', testTitle: '라이프 챕터 & 제2막 전환 준비도', archetype: '따뜻한 멘토·연결자 챕터' },
+                { time: '2026-12-02 22:30', device: '모바일', channel: '지인·카톡 추천', age: '40대', interest: '마음 회복', testTitle: '동양 4군자 마음 기질분석', archetype: '매화 (梅花) — 선구적 통찰 기질' },
+                { time: '2026-12-02 14:15', device: '모바일', channel: '인스타·SNS', age: '10·20대', interest: '대인관계', testTitle: '퍼스널 컬러 탐색', archetype: '가을 웜톤 (Autumn Mute)' }
             ],
             tests: [
                 {
@@ -1741,6 +1913,18 @@
                 if (Array.isArray(parsed.kakaoRequests)) {
                     state.kakaoRequests = parsed.kakaoRequests;
                 }
+                if (parsed.pdfLinks && typeof parsed.pdfLinks === 'object') {
+                    state.pdfLinks = { ...state.pdfLinks, ...parsed.pdfLinks };
+                }
+                if (Array.isArray(parsed.visitorLogs) && parsed.visitorLogs.length) {
+                    state.visitorLogs = parsed.visitorLogs;
+                }
+                if (parsed.visitorProfile && typeof parsed.visitorProfile === 'object') {
+                    state.visitorProfile = parsed.visitorProfile;
+                }
+                if (typeof parsed.sheetWebhookUrl === 'string') {
+                    state.sheetWebhookUrl = parsed.sheetWebhookUrl;
+                }
             } catch (e) {
                 // Ignore storage read errors in restricted iframes
             }
@@ -1751,11 +1935,110 @@
                 localStorage.setItem(STORAGE_KEY, JSON.stringify({
                     savedResults: state.savedResults,
                     purchasedPdfs: state.purchasedPdfs,
-                    kakaoRequests: state.kakaoRequests
+                    kakaoRequests: state.kakaoRequests,
+                    pdfLinks: state.pdfLinks,
+                    visitorLogs: state.visitorLogs,
+                    visitorProfile: state.visitorProfile,
+                    sheetWebhookUrl: state.sheetWebhookUrl
                 }));
             } catch (e) {
                 // Ignore storage write errors in restricted iframes
             }
+        }
+
+        // 2-B. VISITOR INSIGHT TRACKING & PRE-RESULT 3-SECOND CHECK
+        let pendingInsightRecord = null;
+        let pendingInsightCallback = null;
+        let tempInsightDraft = { age: '', interest: '', channel: '' };
+
+        function detectDevice() {
+            return (window.innerWidth < 768 || /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)) ? '모바일' : 'PC';
+        }
+
+        function detectAutoChannel() {
+            const ref = (document.referrer || '').toLowerCase();
+            const search = (window.location.search || '').toLowerCase();
+            if (ref.includes('instagram') || search.includes('insta')) return '인스타·SNS';
+            if (ref.includes('kakao') || search.includes('kakao')) return '지인·카톡 추천';
+            if (ref.includes('naver') || ref.includes('google') || ref.includes('daum')) return '네이버·구글 검색';
+            return '직접 접속';
+        }
+
+        function sendToGoogleSheet(logEntry) {
+            const url = (state.sheetWebhookUrl || '').trim();
+            if (!url) return;
+            try {
+                fetch(url, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: JSON.stringify(logEntry)
+                }).catch(() => {});
+            } catch (e) {
+                // Silent fail to keep user experience uninterrupted
+            }
+        }
+
+        function recordVisitorCompletion(record, profile) {
+            const now = new Date();
+            const timeStr = `${now.toISOString().slice(0, 10)} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+            const entry = {
+                time: timeStr,
+                device: detectDevice(),
+                channel: (profile && profile.channel) || detectAutoChannel(),
+                age: (profile && profile.age) || '미선택',
+                interest: (profile && profile.interest) || '미선택',
+                testTitle: record.title,
+                archetype: record.archetype
+            };
+            state.visitorLogs.unshift(entry);
+            savePersistedState();
+            sendToGoogleSheet(entry);
+        }
+
+        function triggerPreResultCheck(record, revealCallback) {
+            if (state.visitorProfile) {
+                recordVisitorCompletion(record, state.visitorProfile);
+                revealCallback();
+                return;
+            }
+            pendingInsightRecord = record;
+            pendingInsightCallback = revealCallback;
+            tempInsightDraft = { age: '', interest: '', channel: '' };
+
+            ['age', 'interest', 'channel'].forEach(group => {
+                document.querySelectorAll('.insight-chip-' + group).forEach(btn => {
+                    btn.className = `insight-chip-${group} px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all`;
+                });
+            });
+            openModal('pre-result-insight-modal');
+        }
+
+        function pickInsightChip(group, value, el) {
+            tempInsightDraft[group] = value;
+            document.querySelectorAll('.insight-chip-' + group).forEach(btn => {
+                btn.className = `insight-chip-${group} px-3 py-2 rounded-xl bg-oatmeal border border-borderline text-xs font-semibold text-charcoal hover:border-sage transition-all`;
+            });
+            el.className = `insight-chip-${group} px-3 py-2 rounded-xl bg-sage border border-sage text-xs font-bold text-white shadow-sm transition-all`;
+        }
+
+        function submitPreResultInsight(skipped) {
+            const profile = skipped
+                ? { age: '미선택', interest: '미선택', channel: detectAutoChannel() }
+                : {
+                    age: tempInsightDraft.age || '미선택',
+                    interest: tempInsightDraft.interest || '미선택',
+                    channel: tempInsightDraft.channel || detectAutoChannel()
+                };
+            state.visitorProfile = profile;
+            if (pendingInsightRecord) {
+                recordVisitorCompletion(pendingInsightRecord, profile);
+            }
+            closeModal('pre-result-insight-modal');
+            const cb = pendingInsightCallback;
+            pendingInsightRecord = null;
+            pendingInsightCallback = null;
+            if (typeof cb === 'function') cb();
         }
 
         // 3. RENDER 15 ASSESSMENTS CATALOG
@@ -1919,21 +2202,23 @@
                 savePersistedState();
                 updateSavedBadge();
 
-                // Show Result
-                document.getElementById('quiz-progress-wrap').classList.add('hidden');
-                document.getElementById('quiz-question-box').classList.add('hidden');
-                document.getElementById('quiz-result-box').classList.remove('hidden');
+                triggerPreResultCheck(record, () => {
+                    // Show Result
+                    document.getElementById('quiz-progress-wrap').classList.add('hidden');
+                    document.getElementById('quiz-question-box').classList.add('hidden');
+                    document.getElementById('quiz-result-box').classList.remove('hidden');
 
-                document.getElementById('quiz-result-date').textContent = `완료일 ${today}`;
-                document.getElementById('quiz-result-tagline').textContent = profile.tagline;
-                document.getElementById('quiz-result-archetype').textContent = profile.title;
-                document.getElementById('quiz-result-summary').textContent = profile.summary;
-                document.getElementById('quiz-result-bars').innerHTML = renderScoreBarsHtml(scores);
-                document.getElementById('quiz-result-strengths').textContent = profile.strengths;
-                document.getElementById('quiz-result-tip').textContent = profile.tip;
-                document.getElementById('quiz-result-reflection').textContent = profile.reflection;
+                    document.getElementById('quiz-result-date').textContent = `완료일 ${today}`;
+                    document.getElementById('quiz-result-tagline').textContent = profile.tagline;
+                    document.getElementById('quiz-result-archetype').textContent = profile.title;
+                    document.getElementById('quiz-result-summary').textContent = profile.summary;
+                    document.getElementById('quiz-result-bars').innerHTML = renderScoreBarsHtml(scores);
+                    document.getElementById('quiz-result-strengths').textContent = profile.strengths;
+                    document.getElementById('quiz-result-tip').textContent = profile.tip;
+                    document.getElementById('quiz-result-reflection').textContent = profile.reflection;
 
-                showToast(`‘${currentTest.title}’ 결과가 내 결과 보관함에 저장되었습니다.`);
+                    showToast(`‘${currentTest.title}’ 결과가 내 결과 보관함에 저장되었습니다.`);
+                });
             }
         }
 
@@ -2356,32 +2641,34 @@
                 savePersistedState();
                 updateSavedBadge();
 
-                // Show Result
-                document.getElementById('light-progress-wrap').classList.add('hidden');
-                document.getElementById('light-question-box').classList.add('hidden');
-                document.getElementById('light-result-box').classList.remove('hidden');
+                triggerPreResultCheck(record, () => {
+                    // Show Result
+                    document.getElementById('light-progress-wrap').classList.add('hidden');
+                    document.getElementById('light-question-box').classList.add('hidden');
+                    document.getElementById('light-result-box').classList.remove('hidden');
 
-                document.getElementById('light-result-date').textContent = `완료일 ${today}`;
-                document.getElementById('light-result-tagline').textContent = res.tagline;
-                document.getElementById('light-result-archetype').textContent = res.title;
-                document.getElementById('light-result-summary').textContent = res.summary;
-                document.getElementById('light-result-strengths').textContent = res.strengths;
-                document.getElementById('light-result-tip').textContent = res.tip;
+                    document.getElementById('light-result-date').textContent = `완료일 ${today}`;
+                    document.getElementById('light-result-tagline').textContent = res.tagline;
+                    document.getElementById('light-result-archetype').textContent = res.title;
+                    document.getElementById('light-result-summary').textContent = res.summary;
+                    document.getElementById('light-result-strengths').textContent = res.strengths;
+                    document.getElementById('light-result-tip').textContent = res.tip;
 
-                const swatchBox = document.getElementById('light-result-swatches');
-                if (res.swatches && res.swatches.length) {
-                    swatchBox.classList.remove('hidden');
-                    swatchBox.innerHTML = `<span class="text-[11px] font-bold text-sage mr-1">추천 컬러</span>` + res.swatches.map(hex => `
-                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white border border-borderline text-[10px] font-mono text-charcoal">
-                            <span class="w-3 h-3 rounded-full border border-black/10" style="background:${hex}"></span>${hex}
-                        </span>
-                    `).join('');
-                } else {
-                    swatchBox.classList.add('hidden');
-                    swatchBox.innerHTML = '';
-                }
+                    const swatchesEl = document.getElementById('light-result-swatches');
+                    if (res.swatches && res.swatches.length) {
+                        swatchesEl.classList.remove('hidden');
+                        swatchesEl.innerHTML = `<span class="text-[11px] font-bold text-sage mr-1">추천 팔레트:</span>` + res.swatches.map(hex => `
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white border border-borderline text-[10px] font-mono text-charcoal">
+                                <span class="w-3 h-3 rounded-full border border-black/10" style="background:${hex}"></span>${hex}
+                            </span>
+                        `).join('');
+                    } else {
+                        swatchesEl.classList.add('hidden');
+                        swatchesEl.innerHTML = '';
+                    }
 
-                showToast(`‘${currentLightTest.title}’ 결과가 내 결과 보관함에 저장되었습니다.`);
+                    showToast(`‘${currentLightTest.title}’ 결과가 내 결과 보관함에 저장되었습니다.`);
+                });
             }
         }
 
@@ -2389,11 +2676,24 @@
             if (currentLightTest) openLightTest(currentLightTest.id);
         }
 
-        // 7. CHECKOUT & DIGITAL CONTENT CONSENT
-        let pendingCheckout = { name: '', price: 0 };
+        // 7. CHECKOUT & DIGITAL CONTENT CONSENT (로그인 필수 연동)
+        let pendingCheckout = { name: '', price: 0, pdfKey: 'single' };
+        let resumeCheckoutAfterLogin = false;
+
+        function resolvePdfKey(name) {
+            if (name.includes('올인원')) return 'master';
+            if (name.includes('시그니처') || name.includes('번들')) return 'bundle';
+            return 'single';
+        }
 
         function openCheckoutModal(name, price) {
-            pendingCheckout = { name, price };
+            pendingCheckout = { name, price, pdfKey: resolvePdfKey(name) };
+            if (!state.currentUser) {
+                resumeCheckoutAfterLogin = true;
+                showToast('유료 PDF 워크북은 로그인 후 안전하게 구매·소장하실 수 있습니다.');
+                openAuthModal('login');
+                return;
+            }
             document.getElementById('checkout-item-name').textContent = name;
             document.getElementById('checkout-item-price').textContent = '₩' + price.toLocaleString();
             document.getElementById('digital-consent-checkbox').checked = false;
@@ -2401,14 +2701,25 @@
         }
 
         function completeDemoPurchase() {
+            if (!state.currentUser) {
+                closeModal('checkout-modal');
+                showToast('로그인 후 결제를 진행해 주세요.');
+                openAuthModal('login');
+                return;
+            }
             const consent = document.getElementById('digital-consent-checkbox').checked;
             if (!consent) {
                 showToast('디지털 콘텐츠(PDF) 환불 제한 안내에 동의해 주세요.');
                 return;
             }
             const today = new Date().toISOString().slice(0, 10);
-            const buyer = state.currentUser ? state.currentUser.name : '비회원(체험)';
-            state.purchasedPdfs.unshift({ title: pendingCheckout.name, date: today });
+            const buyer = state.currentUser.name;
+            state.purchasedPdfs.unshift({
+                title: pendingCheckout.name,
+                pdfKey: pendingCheckout.pdfKey,
+                ownerEmail: state.currentUser.email,
+                date: today
+            });
             state.orders.unshift({
                 id: 'ORD-' + Math.floor(100000 + Math.random() * 900000),
                 buyer,
@@ -2419,7 +2730,7 @@
             savePersistedState();
             updateSavedBadge();
             closeModal('checkout-modal');
-            showToast('결제가 완료되었습니다! 내 결과 보관함에서 PDF를 확인하세요.');
+            showToast('결제가 완료되었습니다! 내 결과 보관함에서 PDF를 다운로드하세요.');
         }
 
         // 8. AUTHENTICATION, MY RESULTS VIEWER & KAKAOTALK DELIVERY
@@ -2427,7 +2738,9 @@
             if (state.currentUser) {
                 // If already logged in, log out cleanly
                 state.currentUser = null;
+                resumeCheckoutAfterLogin = false;
                 renderHeaderAuth();
+                updateSavedBadge();
                 showToast('로그아웃 되었습니다.');
                 return;
             }
@@ -2464,8 +2777,13 @@
             const found = state.members.find(m => m.email === email);
             state.currentUser = found || { name: email.split('@')[0], email, role: '일반회원' };
             renderHeaderAuth();
+            updateSavedBadge();
             closeModal('auth-modal');
             showToast(`${state.currentUser.name}님, 환영합니다!`);
+            if (resumeCheckoutAfterLogin) {
+                resumeCheckoutAfterLogin = false;
+                openCheckoutModal(pendingCheckout.name, pendingCheckout.price);
+            }
         }
 
         function handleSignup(e) {
@@ -2477,22 +2795,34 @@
             state.members.unshift(newMember);
             state.currentUser = newMember;
             renderHeaderAuth();
+            updateSavedBadge();
             closeModal('auth-modal');
             showToast(`${name}님, 회원가입이 완료되었습니다! (관리자 목록에 실시간 반영됨)`);
+            if (resumeCheckoutAfterLogin) {
+                resumeCheckoutAfterLogin = false;
+                openCheckoutModal(pendingCheckout.name, pendingCheckout.price);
+            }
         }
 
         function quickDemoLogin(type) {
             if (type === 'admin') {
                 state.currentUser = { name: '관리자', email: 'admin@mentora.co.kr', role: '관리자' };
+                resumeCheckoutAfterLogin = false;
                 renderHeaderAuth();
+                updateSavedBadge();
                 closeModal('auth-modal');
                 openAdminConsole();
                 showToast('관리자 계정으로 접속했습니다.');
             } else {
                 state.currentUser = { name: '김미화', email: 'mihwa@mentora.co.kr', role: '프리미엄' };
                 renderHeaderAuth();
+                updateSavedBadge();
                 closeModal('auth-modal');
                 showToast('김미화님(일반 체험 회원)으로 로그인되었습니다.');
+                if (resumeCheckoutAfterLogin) {
+                    resumeCheckoutAfterLogin = false;
+                    openCheckoutModal(pendingCheckout.name, pendingCheckout.price);
+                }
             }
         }
 
@@ -2507,8 +2837,14 @@
             }
         }
 
+        function getOwnedPdfsForCurrentUser() {
+            if (!state.currentUser) return [];
+            return state.purchasedPdfs.filter(p => !p.ownerEmail || p.ownerEmail === state.currentUser.email);
+        }
+
         function updateSavedBadge() {
-            document.getElementById('saved-count-badge').textContent = state.savedResults.length + state.purchasedPdfs.length;
+            const ownedCount = getOwnedPdfsForCurrentUser().length;
+            document.getElementById('saved-count-badge').textContent = state.savedResults.length + ownedCount;
         }
 
         function openMyResultsModal() {
@@ -2528,17 +2864,60 @@
             `).join('') : '<p class="text-xs text-muted">아직 완료한 탐색 기록이 없습니다. 원하는 검사지를 선택해 시작해 보세요!</p>';
 
             const pdfList = document.getElementById('my-pdfs-list');
-            pdfList.innerHTML = state.purchasedPdfs.length ? state.purchasedPdfs.map(p => `
-                <div class="p-3.5 rounded-xl bg-terracotta-soft/50 border border-terracotta/20 flex items-center justify-between gap-3">
-                    <div>
-                        <p class="font-serif text-sm font-bold text-charcoal">${p.title}</p>
-                        <p class="text-[11px] text-muted mt-0.5">발급일: ${p.date}</p>
+            if (!state.currentUser) {
+                pdfList.innerHTML = `
+                    <div class="p-5 rounded-2xl bg-oatmeal border border-borderline text-center space-y-2.5">
+                        <div class="w-10 h-10 mx-auto rounded-full bg-white border border-borderline flex items-center justify-center text-sage">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                        </div>
+                        <p class="font-serif text-sm font-bold text-charcoal">유료 PDF 보관함은 로그인 후 이용 가능합니다</p>
+                        <p class="text-xs text-muted leading-relaxed">구매하신 60p+ 심층 워크북은 본인 계정으로 로그인해야 안전하게 열람·다운로드할 수 있습니다.</p>
+                        <button onclick="closeModal('my-results-modal'); openAuthModal('login');" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-sage hover:bg-sage-light text-white text-xs font-bold transition-colors">
+                            로그인하고 내 PDF 확인하기
+                        </button>
                     </div>
-                    <button onclick="showToast('PDF 워크북 다운로드를 시작합니다.')" class="px-3 py-1.5 rounded-lg bg-sage text-white text-xs font-bold hover:bg-sage-light">PDF 받기</button>
-                </div>
-            `).join('') : '<p class="text-xs text-muted">소장 중인 PDF 가이드북이 없습니다.</p>';
+                `;
+            } else {
+                const ownedPdfs = getOwnedPdfsForCurrentUser();
+                pdfList.innerHTML = ownedPdfs.length ? ownedPdfs.map((p, i) => `
+                    <div class="p-3.5 rounded-xl bg-terracotta-soft/50 border border-terracotta/20 flex items-center justify-between gap-3">
+                        <div>
+                            <p class="font-serif text-sm font-bold text-charcoal">${p.title}</p>
+                            <p class="text-[11px] text-muted mt-0.5">발급일: ${p.date} · 계정: ${state.currentUser.email}</p>
+                        </div>
+                        <button onclick="downloadOwnedPdf('${p.pdfKey || resolvePdfKey(p.title)}', '${p.title.replace(/'/g, "\\'")}')" class="shrink-0 px-3.5 py-2 rounded-lg bg-sage text-white text-xs font-bold hover:bg-sage-light transition-colors">PDF 받기</button>
+                    </div>
+                `).join('') : `
+                    <div class="p-4 rounded-xl bg-oatmeal border border-borderline flex items-center justify-between gap-3">
+                        <p class="text-xs text-muted">${state.currentUser.name}님 계정에 아직 소장 중인 PDF 가이드북이 없습니다.</p>
+                        <a href="#guidebooks" onclick="closeModal('my-results-modal')" class="shrink-0 px-3 py-1.5 rounded-lg bg-white border border-borderline text-xs font-bold text-sage hover:border-sage">가이드북 보기</a>
+                    </div>
+                `;
+            }
 
             openModal('my-results-modal');
+        }
+
+        function downloadOwnedPdf(pdfKey, title) {
+            if (!state.currentUser) {
+                showToast('로그인한 회원만 PDF를 다운로드할 수 있습니다.');
+                openAuthModal('login');
+                return;
+            }
+            const url = (state.pdfLinks && state.pdfLinks[pdfKey]) ? state.pdfLinks[pdfKey].trim() : '';
+            if (!url) {
+                showToast('PDF 파일 링크가 아직 등록되지 않았습니다. 관리자 설정에서 등록해 주세요.');
+                return;
+            }
+            const link = document.createElement('a');
+            link.href = url;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.download = `${title}.pdf`;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast(`‘${title}’ PDF 다운로드를 시작합니다.`);
         }
 
         function openResultDetail(idx) {
@@ -2704,10 +3083,100 @@
             document.getElementById('admin-input-notice').value = document.getElementById('site-notice-text').textContent;
             document.getElementById('admin-input-biz1').value = document.getElementById('footer-biz-line1').textContent.trim();
             document.getElementById('admin-input-biz2').value = document.getElementById('footer-biz-line2').textContent.trim();
+            document.getElementById('admin-input-pdf-single').value = state.pdfLinks.single || '';
+            document.getElementById('admin-input-pdf-bundle').value = state.pdfLinks.bundle || '';
+            document.getElementById('admin-input-pdf-master').value = state.pdfLinks.master || '';
+            document.getElementById('admin-input-sheet-url').value = state.sheetWebhookUrl || '';
+
+            renderAdminInsights();
+        }
+
+        function renderAdminInsights() {
+            const logs = state.visitorLogs || [];
+            const total = logs.length;
+            const mobileCount = logs.filter(l => l.device === '모바일').length;
+            const mobilePct = total ? Math.round((mobileCount / total) * 100) : 0;
+
+            const tally = (key, excludeUnset) => {
+                const map = {};
+                logs.forEach(l => {
+                    const val = l[key] || '미선택';
+                    if (excludeUnset && val === '미선택') return;
+                    map[val] = (map[val] || 0) + 1;
+                });
+                return Object.entries(map).sort((a, b) => b[1] - a[1]);
+            };
+
+            const ageRank = tally('age', true);
+            const interestRank = tally('interest', true);
+            const testRank = tally('testTitle', false).slice(0, 5);
+
+            document.getElementById('insight-kpi-total').textContent = `${total}건`;
+            document.getElementById('insight-kpi-mobile').textContent = `${mobilePct}%`;
+            document.getElementById('insight-kpi-top-age').textContent = ageRank.length ? ageRank[0][0] : '-';
+            document.getElementById('insight-kpi-top-interest').textContent = interestRank.length ? interestRank[0][0] : '-';
+
+            const renderBarList = (entries, barColor) => {
+                if (!entries.length) return '<p class="text-xs text-muted">수집된 데이터가 아직 없습니다.</p>';
+                const sum = entries.reduce((acc, e) => acc + e[1], 0) || 1;
+                return entries.map(([label, cnt]) => {
+                    const pct = Math.round((cnt / sum) * 100);
+                    return `
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold text-charcoal mb-1">
+                                <span class="truncate pr-2">${label}</span>
+                                <span class="text-muted shrink-0">${cnt}건 (${pct}%)</span>
+                            </div>
+                            <div class="w-full h-2 bg-oatmeal rounded-full overflow-hidden">
+                                <div class="h-full ${barColor} rounded-full" style="width:${pct}%"></div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            };
+
+            document.getElementById('insight-chart-age').innerHTML = renderBarList(ageRank, 'bg-sage');
+            document.getElementById('insight-chart-interest').innerHTML = renderBarList(interestRank, 'bg-terracotta');
+            document.getElementById('insight-chart-tests').innerHTML = renderBarList(testRank, 'bg-charcoal');
+
+            const tbody = document.getElementById('admin-insights-tbody');
+            tbody.innerHTML = logs.length ? logs.map(l => `
+                <tr>
+                    <td class="py-3 pr-3 text-muted whitespace-nowrap">${l.time}</td>
+                    <td class="py-3 pr-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-md ${l.device === '모바일' ? 'bg-sage-soft text-sage' : 'bg-sand text-charcoal'} text-[11px] font-bold">${l.device}</span></td>
+                    <td class="py-3 pr-3 text-muted whitespace-nowrap">${l.channel}</td>
+                    <td class="py-3 pr-3 font-semibold text-charcoal whitespace-nowrap">${l.age}</td>
+                    <td class="py-3 pr-3 text-terracotta font-semibold whitespace-nowrap">${l.interest}</td>
+                    <td class="py-3 pr-3 text-charcoal">${l.testTitle}</td>
+                    <td class="py-3 text-sage font-semibold">${l.archetype}</td>
+                </tr>
+            `).join('') : '<tr><td colspan="7" class="py-6 text-center text-xs text-muted">아직 무료 참여 로그가 없습니다.</td></tr>';
+        }
+
+        function exportVisitorLogsCsv() {
+            const logs = state.visitorLogs || [];
+            if (!logs.length) {
+                showToast('다운로드할 참여 로그가 없습니다.');
+                return;
+            }
+            const header = ['시간', '기기', '유입경로', '연령대', '관심사', '완료한검사', '결과유형'];
+            const rows = logs.map(l => [l.time, l.device, l.channel, l.age, l.interest, l.testTitle, l.archetype]
+                .map(v => `"${String(v || '').replace(/"/g, '""')}"`).join(','));
+            const csv = '\uFEFF' + [header.join(','), ...rows].join('\n');
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `mentora-visitor-insights-${new Date().toISOString().slice(0, 10)}.csv`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast('방문자 인사이트 엑셀(CSV) 파일이 다운로드되었습니다.');
         }
 
         function switchAdminTab(tab) {
-            ['tests', 'members', 'orders', 'kakao', 'settings'].forEach(p => {
+            ['tests', 'insights', 'members', 'orders', 'kakao', 'settings'].forEach(p => {
                 document.getElementById('admin-panel-' + p).classList.add('hidden');
                 document.getElementById('adtab-' + p).className = 'admin-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white text-muted border border-borderline whitespace-nowrap';
             });
@@ -2734,7 +3203,14 @@
             document.getElementById('site-notice-text').textContent = document.getElementById('admin-input-notice').value;
             document.getElementById('footer-biz-line1').textContent = document.getElementById('admin-input-biz1').value;
             document.getElementById('footer-biz-line2').textContent = document.getElementById('admin-input-biz2').value;
-            showToast('상단 공지 및 사업자 정보가 사이트에 즉시 반영되었습니다.');
+            state.pdfLinks = {
+                single: document.getElementById('admin-input-pdf-single').value.trim(),
+                bundle: document.getElementById('admin-input-pdf-bundle').value.trim(),
+                master: document.getElementById('admin-input-pdf-master').value.trim()
+            };
+            state.sheetWebhookUrl = document.getElementById('admin-input-sheet-url').value.trim();
+            savePersistedState();
+            showToast('상단 공지, 사업자 정보, PDF 링크 및 구글 시트 연동이 반영되었습니다.');
         }
 
         // 10. LEGAL POLICY MODAL
