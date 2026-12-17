@@ -1,36 +1,39 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>멘토라 (Mentora) — AI 성향 분석 × 동서양 기질 아카이브</title>
-    <link>https://mentora.co.kr/</link>
-    <description>16유형 선호지표, 에니어그램, Big Five부터 멘토라 독점 동양 4군자 마음 기질분석과 60p+ 심층 PDF 워크북까지. 흩어진 나를 하나로 읽는 자기이해 성향 아카이브.</description>
-    <language>ko</language>
-    <pubDate>Fri, 04 Dec 2026 00:30:00 +0900</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 00:30:00 +0900</lastBuildDate>
-    <atom:link href="https://mentora.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>18종 통합 성향·기질 무료 탐색 아카이브</title>
+  <link>https://mentora.co.kr/#assessments</link>
+  <guid isPermaLink="true">https://mentora.co.kr/#assessments</guid>
+  <description>16유형 선호지표, 에니어그램 9유형, Big Five, 사랑의 언어, 번아웃 점검 등 18가지 자기이해 성향 탐색을 로그인 없이 무료로 체험해 보세요.</description>
+  <pubDate>Thu, 17 Dec 2026 19:20:00 +0900</pubDate>
+</item>
 
-    <item>
-      <title>15종 통합 성향·기질 무료 탐색 아카이브</title>
-      <link>https://mentora.co.kr/#assessments</link>
-      <guid isPermaLink="true">https://mentora.co.kr/#assessments</guid>
-      <description>16유형 선호지표, 에니어그램 9유형, Big Five, 사랑의 언어, 마음 회복탄력성, 가치관 나침반 등 15가지 자기이해 성향 탐색을 무료로 체험해 보세요.</description>
-      <pubDate>Fri, 04 Dec 2026 00:30:00 +0900</pubDate>
-    </item>
+<item>
+  <title>멘토라 독점 — 동양 4군자·오행·사상·음양 마음 기질분석</title>
+  <link>https://mentora.co.kr/#four-gentlemen</link>
+  <guid isPermaLink="true">https://mentora.co.kr/#four-gentlemen</guid>
+  <description>매화·난초·국화·대나무 네 가지 동양의 상징과 오행·사상·음양 에너지를 현대적 성향 언어로 풀어낸 멘토라 시그니처 기질 탐색입니다.</description>
+  <pubDate>Thu, 17 Dec 2026 19:20:00 +0900</pubDate>
+</item>
 
-    <item>
-      <title>멘토라 독점 — 동양 4군자(四君子) 마음 기질분석</title>
-      <link>https://mentora.co.kr/#four-gentlemen</link>
-      <guid isPermaLink="true">https://mentora.co.kr/#four-gentlemen</guid>
-      <description>매화·난초·국화·대나무 네 가지 동양의 상징을 현대적 성향 언어로 재해석한 멘토라 시그니처 기질 탐색으로 나의 품격과 관계의 온도를 발견해 보세요.</description>
-      <pubDate>Fri, 04 Dec 2026 00:30:00 +0900</pubDate>
-    </item>
+<item>
+  <title>동서양 궁합·기질 케미 분석기 (16유형 256쌍 &amp; 4군자 16쌍)</title>
+  <link>https://mentora.co.kr/#compatibility</link>
+  <guid isPermaLink="true">https://mentora.co.kr/#compatibility</guid>
+  <description>연인·썸·부부·가족·직장 동료·친구 조합별 케미 지수와 갈등 배려 포인트, 추천 대화 문장을 바로 확인하세요.</description>
+  <pubDate>Thu, 17 Dec 2026 19:20:00 +0900</pubDate>
+</item>
 
-    <item>
-      <title>나만을 위한 60p+ 심층 PDF 워크북 에디션</title>
-      <link>https://mentora.co.kr/#guidebooks</link>
-      <guid isPermaLink="true">https://mentora.co.kr/#guidebooks</guid>
-      <description>유형별 강점과 추천 직무 30선, 연애·부부·팀 소통 매뉴얼, 30일 자기성찰 질문지까지 담은 평생 소장 PDF 워크북을 확인해 보세요.</description>
-      <pubDate>Fri, 04 Dec 2026 00:30:00 +0900</pubDate>
-    </item>
-  </channel>
-</rss>
+<item>
+  <title>5권 완결 심층 분석 워크북 &amp; PDF 가이드북</title>
+  <link>https://mentora.co.kr/#guidebooks</link>
+  <guid isPermaLink="true">https://mentora.co.kr/#guidebooks</guid>
+  <description>결제 즉시 웹북 전문 열람, 직접 노트 작성 및 A4 PDF 저장이 가능한 16유형·에니어그램·동양 4군자·Big Five·관계 조율 핸드북 5권 전집입니다.</description>
+  <pubDate>Thu, 17 Dec 2026 19:20:00 +0900</pubDate>
+</item>
+
+<item>
+  <title>마음 인사이트 매거진 20편 에디토리얼 칼럼</title>
+  <link>https://mentora.co.kr/#blog-magazine</link>
+  <guid isPermaLink="true">https://mentora.co.kr/#blog-magazine</guid>
+  <description>성격·기질, 동양 4군자, 관계·소통, 마음 회복, 진로·인생 2막 5가지 주제로 깊이 읽는 20편의 자기이해 칼럼을 만나보세요.</description>
+  <pubDate>Thu, 17 Dec 2026 19:20:00 +0900</pubDate>
+</item>
